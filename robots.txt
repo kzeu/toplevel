@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /pagamentos/
+Disallow: /storage/
+
+Sitemap: https://toplevelsistemas.com.br/sitemap.php
